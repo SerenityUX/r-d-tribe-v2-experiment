@@ -1,0 +1,10 @@
+# Pin torch to match readme; adjust CUDA wheel index for your platform.
+torch==2.6.0
+transformers>=4.40.0
+accelerate>=0.34.0
+peft>=0.12.0
+numpy>=1.26.0
+nilearn>=0.10.0
+
+# TRIBE v2 (also requires Hugging Face auth for meta-llama/Llama-3.2-3B):
+#   pip install git+https://github.com/facebookresearch/tribev2.git
